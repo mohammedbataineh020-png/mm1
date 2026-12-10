@@ -499,3 +499,7 @@ svg { display: block; }
 
 /* Hide unavailable OAuth entry in the dedicated Maskkan deployment. */
 .google-signin[hidden] { display: none !important; }
+
+/* Maskkan brand */
+:root{--bg:#24263d;--card:#35344d;--text:#f3efe6;--muted:#c5c2ce;--line:#ffffff26;--lamp-accent:#c6d96b;--lamp-secondary:#a9bd51;--accent-rgb:198,217,107;--btn-text:#24263d}
+.stage{background:radial-gradient(ellipse at 15% 35%,#48435b,transparent 55%),#24263d}.card{background:linear-gradient(150deg,#35344d,#24263d);border:1px solid #bd806966;box-shadow:0 30px 80px #12132288;padding:34px}.card-title{font-size:2rem}.card-subtitle,.auth-note{color:#c5c2ce;font-size:.85rem}.label{color:#f3efe6;font-size:.85rem}.field input{background:#ffffff0b;border-color:#ffffff30;font-size:16px}.field input::placeholder{color:#aaa8b8}.field .ico,.eye{color:#c5c2ce}.auth-tabs{background:#17182b}.auth-tabs::before{background:#484762}.tab{color:#c5c2ce;font-size:.85rem}.submit-btn{background:#c6d96b;color:#24263d;font-size:1rem}.remember{font-size:.85rem}.google-signin{background:#f3efe6;border-color:#bd8069}.maskkan-return{background:#35344d!important;border-color:#bd8069!important}.hint{background:#35344d;color:#f3efe6}button:focus-visible,a:focus-visible{outline:2px solid #c6d96b;outline-offset:4px}@media(max-width:860px){.card{padding:24px}.stage{padding-top:100px}.controls{top:60px}}
